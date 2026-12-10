@@ -1,0 +1,20 @@
+env.env
+.env
+__pycache__/
+*.pyc
+venv/
+.idea/
+yandex_bot_profile/
+
+# Браузерный мусор
+Local State
+Default/
+Crashpad/
+BrowserMetrics/
+ShaderCache/
+GrShaderCache/
+first_party_sets.db*
+Last Version
+Last Browser
+Variations*
+.venv/
